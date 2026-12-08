@@ -1,0 +1,285 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vídeo Personalizado do Papai Noel | Um Natal Inesquecível para seu Filho</title>
+  <meta name="description" content="O Papai Noel fala o nome do seu filho, a idade e deseja um Feliz Natal em um vídeo exclusivo. Receba no seu e-mail em até 10 minutos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="neve" aria-hidden="true"></canvas>
+
+  <!-- Barra de aviso -->
+  <div class="topbar">
+    🎄 Faltam <strong id="dias-natal">--</strong> dias para o Natal — garanta o vídeo do seu filho a tempo!
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">🎅 <span>Recado do Papai Noel</span></a>
+      <nav class="nav">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#precos">Preços</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <a href="#precos" class="btn btn--small">Quero o meu</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <span class="tag">✨ Vídeo 100% personalizado</span>
+        <h1>O Papai Noel vai falar <span class="destaque">o nome do seu filho</span> e desejar um Feliz Natal!</h1>
+        <p class="hero__sub">
+          Imagine a carinha dele ao ver o Bom Velhinho chamando pelo nome, contando que está de olho no
+          seu bom comportamento e mandando um recado especial direto do Polo Norte. ❤️
+        </p>
+        <div class="hero__ctas">
+          <a href="#precos" class="btn btn--pulse">🎁 Quero o vídeo do meu filho</a>
+          <a href="#exemplo" class="btn btn--ghost">▶ Ver exemplo</a>
+        </div>
+        <ul class="hero__provas">
+          <li>⭐⭐⭐⭐⭐ <strong>+2.000</strong> famílias felizes</li>
+          <li>⚡ Receba no e-mail em até 10 minutos</li>
+          <li>🔒 Compra 100% segura</li>
+        </ul>
+      </div>
+      <div class="hero__media" id="exemplo">
+        <div class="video-frame">
+          <img src="img/papai-noel-hero.jpg" alt="Papai Noel acenando em frente à lareira" />
+          <button class="play" aria-label="Assistir exemplo" onclick="abrirExemplo()">▶</button>
+          <div class="video-frame__legenda">"Olá, <strong>Miguel</strong>! Feliz Natal! 🎄"</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como funciona -->
+  <section class="secao" id="como-funciona">
+    <div class="container">
+      <h2 class="titulo">Como funciona? É muito fácil!</h2>
+      <p class="subtitulo">Em 3 passos simples, a magia do Natal chega até a sua casa.</p>
+      <div class="passos">
+        <div class="passo">
+          <div class="passo__num">1</div>
+          <div class="passo__icone">🛒</div>
+          <h3>Escolha seu pacote</h3>
+          <p>Selecione a opção ideal e finalize a compra com Pix ou cartão.</p>
+        </div>
+        <div class="passo">
+          <div class="passo__num">2</div>
+          <div class="passo__icone">📝</div>
+          <h3>Conte sobre a criança</h3>
+          <p>Nome, idade, qual é o sonho dela e algo que fez de especial este ano.</p>
+        </div>
+        <div class="passo">
+          <div class="passo__num">3</div>
+          <div class="passo__icone">📲</div>
+          <h3>Receba o vídeo</h3>
+          <p>O vídeo personalizado chega no seu e-mail em até 10 minutos, pronto para emocionar!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O que o Papai Noel fala -->
+  <section class="secao secao--escura">
+    <div class="container beneficios">
+      <div class="beneficios__texto">
+        <h2 class="titulo titulo--claro">No vídeo, o Papai Noel vai...</h2>
+        <ul class="lista-check">
+          <li>🎅 Chamar a criança <strong>pelo nome</strong></li>
+          <li>🎂 Falar a <strong>idade</strong> dela</li>
+          <li>✨ Falar sobre o <strong>sonho dela</strong></li>
+          <li>🌟 Elogiar algo especial que ela <strong>fez este ano</strong></li>
+          <li>📜 Mostrar que ela está na <strong>Lista dos Bem-Comportados</strong></li>
+          <li>🎄 Desejar um <strong>Feliz Natal</strong> inesquecível</li>
+        </ul>
+        <a href="#precos" class="btn">Quero emocionar meu filho</a>
+      </div>
+      <div class="beneficios__cards">
+        <div class="mini-card">🎥<span>Vídeo em alta qualidade</span></div>
+        <div class="mini-card">💾<span>Seu para sempre</span></div>
+        <div class="mini-card">📤<span>Fácil de compartilhar</span></div>
+        <div class="mini-card">😭<span>Lágrimas de emoção garantidas</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section class="secao" id="depoimentos">
+    <div class="container">
+      <h2 class="titulo">O que as famílias estão dizendo</h2>
+      <p class="subtitulo">Momentos mágicos que ficarão para sempre na memória.</p>
+      <div class="depoimentos">
+        <div class="depoimento">
+          <div class="estrelas">⭐⭐⭐⭐⭐</div>
+          <p>"Minha filha ficou de boca aberta quando o Papai Noel falou o nome dela e o sonho de ser bailarina. Chorei junto! Valeu cada centavo."</p>
+          <div class="autor"><span class="avatar">👩</span><div><strong>Juliana M.</strong><small>Mãe da Alice, 5 anos</small></div></div>
+        </div>
+        <div class="depoimento">
+          <div class="estrelas">⭐⭐⭐⭐⭐</div>
+          <p>"Mostramos na ceia de Natal para a família toda. O Pedro acredita ainda mais no Papai Noel agora. Recomendo demais!"</p>
+          <div class="autor"><span class="avatar">👨</span><div><strong>Rafael S.</strong><small>Pai do Pedro, 6 anos</small></div></div>
+        </div>
+        <div class="depoimento">
+          <div class="estrelas">⭐⭐⭐⭐⭐</div>
+          <p>"Comprei para os meus dois netos. Chegou no meu e-mail em poucos minutos e ficou perfeito. Melhor presente que já dei!"</p>
+          <div class="autor"><span class="avatar">👵</span><div><strong>Dona Célia</strong><small>Avó do Lucas e da Sofia</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preços -->
+  <section class="secao secao--neve" id="precos">
+    <div class="container">
+      <h2 class="titulo">Escolha o seu pacote mágico</h2>
+      <p class="subtitulo">Oferta especial de Natal por tempo limitado ⏳</p>
+      <div class="planos">
+        <div class="plano">
+          <h3>1 Criança</h3>
+          <p class="plano__de">Só uma criança</p>
+          <p class="plano__preco"><small>R$</small>9<small>,90</small></p>
+          <ul>
+            <li>✅ 1 vídeo personalizado</li>
+            <li>✅ Nome, idade e sonho</li>
+            <li>✅ Entrega no e-mail em até 10 minutos</li>
+            <li>✅ Vídeo em alta qualidade</li>
+          </ul>
+          <a href="#" class="btn btn--block js-checkout" data-plano="1-crianca">Quero este</a>
+        </div>
+        <div class="plano plano--destaque">
+          <div class="plano__selo">⭐ MAIS VENDIDO</div>
+          <h3>2 Crianças</h3>
+          <p class="plano__de">Ideal para irmãos</p>
+          <p class="plano__preco"><small>R$</small>15<small>,90</small></p>
+          <ul>
+            <li>✅ Papai Noel fala com 2 crianças</li>
+            <li>✅ Nome, idade e sonho de cada uma</li>
+            <li>✅ Entrega no e-mail em até 10 minutos</li>
+            <li>✅ Vídeo em alta qualidade</li>
+          </ul>
+          <a href="#" class="btn btn--block btn--pulse js-checkout" data-plano="irmaos">Quero este</a>
+        </div>
+        <div class="plano">
+          <h3>Família Toda</h3>
+          <p class="plano__de">Até 5 pessoas</p>
+          <p class="plano__preco"><small>R$</small>29<small>,90</small></p>
+          <ul>
+            <li>✅ Papai Noel fala com até 5 pessoas</li>
+            <li>✅ Ideal para filhos, primos e netos</li>
+            <li>✅ Entrega no e-mail em até 10 minutos</li>
+            <li>✅ Vídeo em alta qualidade</li>
+          </ul>
+          <a href="#" class="btn btn--block js-checkout" data-plano="familia">Quero este</a>
+        </div>
+      </div>
+      <p class="pagamento">💳 Pix • Cartão de crédito • Compra 100% segura</p>
+    </div>
+  </section>
+
+  <!-- Garantia -->
+  <section class="secao">
+    <div class="container garantia">
+      <div class="garantia__selo">100%<small>GARANTIA</small></div>
+      <div>
+        <h2 class="titulo titulo--esq">Satisfação garantida ou seu dinheiro de volta</h2>
+        <p>Se você não ficar encantado com o vídeo, nós refazemos ou devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia. O risco é todo nosso!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="secao secao--clara" id="faq">
+    <div class="container container--estreito">
+      <h2 class="titulo">Perguntas frequentes</h2>
+      <details class="faq">
+        <summary>Em quanto tempo recebo o vídeo?</summary>
+        <p>Em até 10 minutos após o envio das informações da criança, o vídeo chega no seu e-mail.</p>
+      </details>
+      <details class="faq">
+        <summary>Como recebo o vídeo?</summary>
+        <p>Você recebe o vídeo no seu e-mail, em formato MP4, para assistir em qualquer celular, TV ou computador.</p>
+      </details>
+      <details class="faq">
+        <summary>Quais informações preciso enviar?</summary>
+        <p>Nome da criança, idade, qual é o sonho dela e algo especial que ela fez durante o ano (ex.: aprendeu a ler, ajudou em casa).</p>
+      </details>
+      <details class="faq">
+        <summary>O vídeo fica comigo para sempre?</summary>
+        <p>Sim! O vídeo é seu. Você pode guardar, assistir quantas vezes quiser e compartilhar com toda a família.</p>
+      </details>
+      <details class="faq">
+        <summary>Quais as formas de pagamento?</summary>
+        <p>Aceitamos Pix e cartão de crédito. O pagamento é processado em ambiente 100% seguro.</p>
+      </details>
+      <details class="faq">
+        <summary>E se eu não gostar?</summary>
+        <p>Temos garantia total: refazemos o vídeo ou devolvemos seu dinheiro.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA Final -->
+  <section class="cta-final">
+    <div class="container">
+      <h2>Faça deste o Natal mais mágico da vida do seu filho 🎄</h2>
+      <p>As vagas para entrega antes do Natal são limitadas. Garanta já o seu vídeo!</p>
+      <a href="#precos" class="btn btn--grande btn--pulse">🎅 Quero meu vídeo do Papai Noel</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>🎅 Recado do Papai Noel © <span id="ano"></span> — Todos os direitos reservados.</p>
+      <p><small>Este produto é um vídeo digital personalizado. Nenhum produto físico será enviado.</small></p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a href="#" class="whats js-whats" aria-label="Fale conosco no WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff"><path d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.2.6 4.4 1.7 6.3L3 29l7.2-1.9c1.8 1 3.9 1.5 5.9 1.5 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.3c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.3 1.1 1.1-4.2-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.5C5.1 9.9 10 5.1 16 5.1s10.6 4.8 10.6 10.6S21.9 26.3 16 26.3zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5s0-.4 0-.6-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.3.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+
+  <!-- Modal exemplo -->
+  <div class="modal" id="modal" onclick="fecharExemplo(event)">
+    <div class="modal__box">
+      <button class="modal__fechar" onclick="fecharExemplo(event, true)">✕</button>
+      <div class="modal__video" id="modal-video">
+        <p>🎬 Coloque aqui o vídeo de exemplo do Papai Noel.<br /><small>(veja o arquivo script.js → <code>VIDEO_EXEMPLO</code>)</small></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quiz de personalização -->
+  <div class="modal quiz" id="quiz">
+    <div class="quiz__box" role="dialog" aria-modal="true" aria-labelledby="quiz-titulo">
+      <button class="quiz__fechar" onclick="fecharQuiz()" aria-label="Fechar">✕</button>
+      <div class="quiz__topo">
+        <span class="quiz__plano" id="quiz-plano">🎅 1 Criança — R$ 9,90</span>
+        <div class="quiz__progresso"><div class="quiz__barra" id="quiz-barra"></div></div>
+        <span class="quiz__etapa" id="quiz-etapa">Pergunta 1 de 3</span>
+      </div>
+      <h3 class="quiz__titulo" id="quiz-titulo"></h3>
+      <p class="quiz__sub" id="quiz-sub"></p>
+      <div class="quiz__corpo" id="quiz-corpo"></div>
+      <p class="quiz__erro" id="quiz-erro"></p>
+      <div class="quiz__acoes" id="quiz-acoes">
+        <button class="btn btn--ghost" id="quiz-voltar" onclick="voltarQuiz()">← Voltar</button>
+        <button class="btn" id="quiz-avancar" onclick="avancarQuiz()">Próxima →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
