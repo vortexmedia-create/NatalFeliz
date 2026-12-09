@@ -13,7 +13,7 @@ const CONFIG = {
   mensagemWhatsapp: 'Olá! Quero saber mais sobre o vídeo personalizado do Papai Noel 🎅',
   // Vídeo de exemplo: caminho de um .mp4 (ex.: 'video/exemplo.mp4')
   // ou link de embed do YouTube (ex.: 'https://www.youtube.com/embed/ID_DO_VIDEO')
-  VIDEO_EXEMPLO: '',
+  VIDEO_EXEMPLO: 'video/exemplo-papai-noel.mp4',
   // (Opcional) Endereço de um formulário para receber as respostas do quiz por e-mail.
   // Crie grátis em https://formspree.io e cole aqui. Ex.: 'https://formspree.io/f/abcdwxyz'
   formEndpoint: '',
