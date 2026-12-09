@@ -53,6 +53,9 @@ function abrirQuiz(plano) {
   $('quiz-plano').textContent = `🎅 ${p.nome} — R$ ${p.preco}`;
   $('quiz').classList.add('aberto');
   document.body.style.overflow = 'hidden';
+  if (typeof fbq === 'function') {
+    fbq('track', 'ViewContent', { content_name: p.nome, value: Number(p.preco.replace(',', '.')), currency: 'BRL' });
+  }
   renderQuiz();
 }
 
@@ -255,6 +258,9 @@ async function finalizarPedido() {
     <p class="quiz__sub">${temCheckout ? 'Agora é só concluir o pagamento' : 'Agora é só enviar o pedido e concluir o pagamento'} para receber o vídeo no e-mail <strong>${esc(quiz.email)}</strong> em até 10 minutos.</p>
     <a href="${esc(destino)}" target="_blank" rel="noopener" class="btn btn--grande btn--pulse">${temCheckout ? '💳 Ir para o pagamento' : '📲 Enviar pedido e pagar'} — R$ ${p.preco}</a>
   </div>`;
+  if (typeof fbq === 'function') {
+    fbq('track', 'InitiateCheckout', { content_name: p.nome, value: Number(p.preco.replace(',', '.')), currency: 'BRL' });
+  }
   window.open(destino, '_blank');
 }
 
